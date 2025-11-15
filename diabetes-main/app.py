@@ -2,7 +2,7 @@ import streamlit as st
 import joblib
 import numpy as np
 
-model = joblib.load("diabetes_xgb.pkl")
+model = joblib.load("diabetes-main/diabetes_xgb.pkl")
 
 st.title("Prediksi Diabetes - XGBoost")
 
